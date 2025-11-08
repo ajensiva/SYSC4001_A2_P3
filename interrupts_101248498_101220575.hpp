@@ -312,6 +312,21 @@ std::string print_PCB(PCB current, std::vector<PCB> _PCB) {
     return buffer.str();
 }
 
+std::string format_system_status(int time, std::string trace, PCB current, std::vector<PCB> wait_queue) {
+    std::ostringstream ss;
+    ss << "time: " << time << "; current trace: " << trace << "\n";
+    ss << "+------------------------------------------------------+\n";
+    ss << "| PID | program name | partition number | size | state |\n";
+    ss << "+------------------------------------------------------+\n";
+    ss << "| " << current.PID << " | " << current.program_name << " | "
+       << current.partition_number << " | " << current.size << " | running |\n";
+    for (auto& p : wait_queue) {
+        ss << "| " << p.PID << " | " << p.program_name << " | "
+           << p.partition_number << " | " << p.size << " | waiting |\n";
+    }
+    ss << "+------------------------------------------------------+\n";
+    return ss.str();
+}
 
 // Searches the external_files table and returns the size of the program
 unsigned int get_size(std::string name, std::vector<external_file> external_files) {

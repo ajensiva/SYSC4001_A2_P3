@@ -1,0 +1,27 @@
+0, 1, switch to kernel mode
+1, 10, context saved
+11, 1, find vector 2 in memory position 0x0004
+12, 1, load address 0X0695 into the PC
+13, 10, cloning PCB
+23, 0, scheduler called
+24, 1, IRET
+24, 1, switch to kernel mode
+25, 10, context saved
+35, 1, find vector 3 in memory position 0x0006
+36, 1, load address 0X042B into the PC
+37, 50, EXEC ISR
+87, 150, loading program into memory
+237, 3, marking partition as occupied
+240, 6, updating PCB
+246, 0, scheduler called
+247, 1, IRET
+247, 1, switch to kernel mode
+248, 10, context saved
+258, 1, find vector 3 in memory position 0x0006
+259, 1, load address 0X042B into the PC
+260, 25, EXEC ISR
+285, 225, loading program into memory
+510, 3, marking partition as occupied
+513, 6, updating PCB
+519, 0, scheduler called
+520, 1, IRET

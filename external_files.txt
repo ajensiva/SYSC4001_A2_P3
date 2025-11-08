@@ -1,2 +1,6 @@
-program1, 10
-program2, 15
+program1-1,10
+program1-2,15
+program2-1,10
+program2-2,15
+program3-1,10
+init,1
